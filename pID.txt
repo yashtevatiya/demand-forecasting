@@ -1,0 +1,5 @@
+pID: DF-RETAIL-LSTM-2025
+
+Project: Demand Forecasting (Retail)
+Description: Designed and trained LSTM and BiLSTM models for retail demand forecasting. Improved stock prediction accuracy and reduced RMSE by 4%. Enabled better inventory planning and supply chain efficiency.
+Date: 19 September 2025
